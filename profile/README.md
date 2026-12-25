@@ -1,21 +1,19 @@
-# Głusza
+# Unknown Band
 
-🎛️ Indie tech lab for music-focused tools.  
-🛠️ Run by [barmiedev](https://github.com/barmiedev) — shipped with care, vision, and a little noise.  
+**Apps and tools for independent music.**
 
-We build tools that help artists, not just users.  
-Everything here is open, practical, and raw — no fluff, no VC buzzwords.  
+We're a team of independent musicians from Poland, building what we always wished the music industry had given us.
 
-### 🌲 What’s “Głusza”?
+## Products
 
-> **Głusza** *(pronounced: **GWOO-shah**)* — Polish for “a remote, wild place.”  
-> A space to build without noise. Tools for artists, from the creative wilderness.
+### Unknown Band - discover music blindly
+A free mobile app and social network for music lovers. You hear a track with no cover art, title or stats, and you rate it on the sound alone. Rate it up, and the artist is revealed along with their streaming links, socials and upcoming gigs.
+[unknown.band](https://unknown.band) · [For artists](https://artists.unknown.band)
 
-A solo creative studio crafting software for the people behind the music — artists, managers, DIYers, rebels.
+### 🛠️ ManageBand - coming soon
+A set of tools for musicians to handle the work around the music.
 
-### Mission:
-Build thoughtful tools for the backstage of the music world.  
-Make software that respects the craft, chaos, and complexity of making music today.
-
----
-> All projects are public by default. Star, fork, remix — or just follow along.
+## What we stand for
+- **Independent first:** artists come before labels, charts and trends
+- **Made by people:** no AI-generated music
+- **Built by musicians:** we use what we make
